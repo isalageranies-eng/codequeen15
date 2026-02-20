@@ -1,0 +1,28 @@
+*{
+
+    background-color:aqua;
+
+}
+h1{
+
+    color: rgb(18, 21, 240);
+}
+p{
+    color: #011406;
+}
+.facebook{
+    color: rgb(43, 61, 226);
+}
+.fruits{
+    color: blue;
+}
+
+ol{
+    background-color: blueviolet;
+}
+ol li{
+    background-color: blueviolet;
+}
+*{ 
+    background-color: #9dff00;
+} */
